@@ -1,0 +1,7 @@
+RD-CLASSIC-CYD-28
+build=12304
+version=0.12.3-a3-test2
+size=1335040
+sha256=1f4f136986fb16c070aef3d9a124b33ab80124326a7bef3e2ce6c3f7f25de31d
+url=https://github.com/Palacio-jpg/RaceDashboard-Updates/releases/download/v0.12.3-a3-test2/Classic_V0123_A3_Test2.bin
+signature=30460221008d90882d42ba0929a6ee132fa2edca56e2ad31a6733b1b1db40cc91ae4749fad022100ff5eccb990898f0256ba8b8788f6601df45166adf2c1bc54b2775c5200753c04
